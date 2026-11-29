@@ -1,5 +1,5 @@
 {
-  "enrichedAt": "2026-11-22T04:47:58.959Z",
+  "enrichedAt": "2026-11-29T05:17:14.556Z",
   "pastEvents": [
     {
       "id": 1,
@@ -169,7 +169,20 @@
       "type": "Concert",
       "rating": 4,
       "review": "Tight, heavy set from both bands. Nile Theater is the perfect size for this kind of show — close enough to feel the riffs physically.",
-      "enrichment": null
+      "enrichment": {
+        "source": null,
+        "venue": null,
+        "setlist": [],
+        "artistSetlists": null,
+        "images": [],
+        "artistImage": "https://cdn-images.dzcdn.net/images/artist/d8cefacc7795fd93956d2cda81dd7934/250x250-000000-80-0-0.jpg",
+        "ticketUrl": null,
+        "setlistUrl": null,
+        "externalIds": {
+          "setlistfm": null,
+          "ticketmaster": null
+        }
+      }
     },
     {
       "id": 4,
