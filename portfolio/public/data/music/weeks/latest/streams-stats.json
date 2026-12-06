@@ -1,29 +1,29 @@
 {
   "items": {
-    "durationMs": 0,
-    "count": 0,
+    "durationMs": 220800,
+    "count": 1,
     "playedMs": {
       "percentiles": {
         "values": {
-          "1.0": null,
-          "5.0": null,
-          "25.0": null,
-          "50.0": null,
-          "75.0": null,
-          "95.0": null,
-          "99.0": null
+          "1.0": 220800,
+          "5.0": 220800,
+          "25.0": 220800,
+          "50.0": 220800,
+          "75.0": 220800,
+          "95.0": 220800,
+          "99.0": 220800
         }
       },
-      "count": 0,
-      "min": null,
-      "max": null,
-      "avg": null,
-      "sum": 0
+      "count": 1,
+      "min": 220800,
+      "max": 220800,
+      "avg": 220800,
+      "sum": 220800
     },
     "cardinality": {
-      "tracks": 0,
-      "artists": 0,
-      "albums": 0
+      "tracks": 1,
+      "artists": 3,
+      "albums": 1
     }
   }
 }
